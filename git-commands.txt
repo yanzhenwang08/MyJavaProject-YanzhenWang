@@ -1,0 +1,30 @@
+Student Name: Yanzhen Wang
+Assignment: Setting Up Git for a Java Project Lab
+
+Commands to complete the assignment:
+
+1. Check Git installation:
+git --version
+
+2. Configure Git username:
+git config --global user.name "Yanzhen Wang"
+
+3. Configure Git email:
+git config --global user.email "your.email@example.com"
+
+4. Initialize Git repository:
+git init
+
+5. Add project files to staging area:
+git add .
+
+6. Commit the files:
+git commit -m "Initial commit with HelloWorld.java"
+
+7. Check Git status:
+git status
+
+8. Optional GitHub upload commands:
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/MyJavaProject.git
+git push -u origin main
